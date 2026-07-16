@@ -1,0 +1,38 @@
+# Deterministic payee/description rules — first match wins.
+# 'match' is a case-insensitive regex tested against "payee narration".
+# Edit freely for your vendors. Prefer distinctive patterns only.
+rules:
+  - match: "costco|sams club|sam's club|restaurant depot|sysco|us foods"
+    account: Expenses:COGS:IngredientsPackaging
+  - match: "coffee roast|roaster|beans"
+    account: Expenses:COGS:IngredientsPackaging
+  - match: "electric|utility|water|gas bill|power"
+    account: Expenses:Utilities:General
+  - match: "spectrum|at&t|t-mobile|verizon|comcast|internet"
+    account: Expenses:Utilities:Internet
+  - match: "square inc|sq\\* fees|gosq|payment processing"
+    account: Expenses:Fees:PaymentProcessing
+  - match: "stripe"
+    account: Expenses:Fees:Stripe
+  - match: "digitalocean|github|supabase|vercel|aws|heroku|cloudflare"
+    account: Expenses:Technology:Hosting
+  - match: "gusto|payroll|adp|paychex"
+    account: Expenses:Payroll:Wages
+  - match: "irs|usataxpymt|payroll tax"
+    account: Expenses:Payroll:Taxes
+  - match: "comptroller|sales tax|department of revenue"
+    account: Liabilities:SalesTax:State
+  - match: "uline|webstaurant|katom|restaurant supply"
+    account: Expenses:Supplies
+  - match: "home depot|lowes|ace hardware|ace hdwe"
+    account: Expenses:Facilities:Repairs
+  - match: "meta ads|facebook|google ads|mailchimp|instagram ads"
+    account: Expenses:Marketing
+  - match: "insurance"
+    account: Expenses:Insurance
+  - match: "rent|landlord"
+    account: Expenses:Facilities:Rent
+  - match: "interest charge|interest payment"
+    account: Expenses:Interest
+  - match: "amazon mktp|amzn mktp|amazon.com"
+    account: Expenses:Supplies

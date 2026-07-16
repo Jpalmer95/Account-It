@@ -1,0 +1,47 @@
+# ============================================================
+# Wave account name -> beancount account
+# Left side must match Wave's "Account Name" column exactly
+# (including en-dashes – which Wave uses in some names).
+# Copy this file, fill with YOUR Wave names, keep private.
+# ============================================================
+accounts:
+  # --- Assets ---
+  "Business Checking": Assets:Bank:Checking
+  "Square Checking": Assets:Bank:SquareChecking
+  "Lease deposit payment": Assets:LeaseDeposit
+  "Transfer Clearing": Assets:TransferClearing
+
+  # --- Equity ---
+  "Owner": Equity:Owner:Primary
+
+  # --- Income ---
+  "Sales": Income:Sales
+  "Uncategorized Income": Income:Uncategorized
+
+  # --- Liabilities ---
+  "Credit Card": Liabilities:CreditCard:Primary
+  "Sales Tax Payable": Liabilities:SalesTax:State
+
+  # --- COGS ---
+  "Ingredients/Packaging": Expenses:COGS:IngredientsPackaging
+
+  # --- Operating expenses ---
+  "Advertising & Promotion": Expenses:Marketing
+  "Bank Service Charges": Expenses:Fees:Bank
+  "Merchant Account Fees": Expenses:Fees:PaymentProcessing
+  "Interest Expense": Expenses:Interest
+  "Computer – Hardware": Expenses:Technology:Hardware
+  "Computer – Hosting": Expenses:Technology:Hosting
+  "Computer – Software": Expenses:Technology:Software
+  "Computer – Internet": Expenses:Utilities:Internet
+  "Utilities": Expenses:Utilities:General
+  "Rent Expense": Expenses:Facilities:Rent
+  "Repairs & Maintenance": Expenses:Facilities:Repairs
+  "Equipment": Expenses:Equipment
+  "Supplies": Expenses:Supplies
+  "Insurance - Business": Expenses:Insurance
+  "Payroll – Salary & Wages": Expenses:Payroll:Wages
+  "Payroll Tax": Expenses:Payroll:Taxes
+  "Professional Fees": Expenses:Professional
+  "Meals and Entertainment": Expenses:Meals
+  "Uncategorized Expense": Expenses:Uncategorized

@@ -1,0 +1,12 @@
+# SimpleFIN account-id -> beancount account.
+# IDs are stable across syncs. New institutions connected at
+# bridge.simplefin.org appear automatically on the SAME access URL —
+# no new setup token needed. Map them here when the importer warns.
+#
+# Find IDs by running one import and reading the ; source: comments, or by
+# inspecting the SimpleFIN JSON response.
+accounts:
+  # "ACT-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx": Assets:Bank:Checking
+  # "ACT-yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy": Liabilities:CreditCard:Primary
+  "Checking": Assets:Bank:Checking
+  "Credit Card": Liabilities:CreditCard:Primary

@@ -1,0 +1,9 @@
+Account-It
+Copyright 2026 Jonathan Korstad
+
+This product includes software developed for agent-native plain-text
+accounting (Beancount + Fava + bank/POS importers).
+
+Third-party components used at runtime (not redistributed here) include
+Beancount, Fava, SimpleFIN Bridge, and the Square API — each under their
+own terms.

@@ -1,0 +1,9 @@
+;; ============================================================
+;; Account-It — plain-text double-entry books (demo company)
+;; Replace option title + chart/ledger with your own business.
+;; ============================================================
+option "title" "Demo Cafe"
+option "operating_currency" "USD"
+
+include "accounts.beancount"
+include "ledger/2025.beancount"

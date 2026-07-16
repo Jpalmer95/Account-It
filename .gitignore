@@ -1,0 +1,13 @@
+.venv/
+.secrets/
+__pycache__/
+*.pyc
+importers/.simplefin_seen.json
+exports/
+*.zip
+reports/
+*.picklecache
+.env
+*.egg-info/
+dist/
+build/

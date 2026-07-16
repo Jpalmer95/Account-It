@@ -1,0 +1,78 @@
+;; Demo Cafe — fictional sample year (safe to publish, not real books)
+
+2025-01-01 * "Owner contribution"
+  Assets:Bank:Checking                                10000.00 USD
+  Equity:Owner:Primary                               -10000.00 USD
+
+2025-01-02 * "Wholesale Roasters LLC" "Coffee beans"
+  Expenses:COGS:IngredientsPackaging                    420.00 USD
+  Assets:Bank:Checking                                 -420.00 USD
+
+2025-01-03 * "Square" "Daily sales summary"
+  ; source: square-api (demo)
+  Assets:Square:Clearing                                812.45 USD
+  Expenses:Fees:PaymentProcessing                        24.80 USD
+  Liabilities:SalesTax:State                            -62.10 USD
+  Income:Sales                                         -775.15 USD
+
+2025-01-04 * "Square" "Payout to bank"
+  Assets:Bank:SquareChecking                            812.45 USD
+  Assets:Square:Clearing                               -812.45 USD
+
+2025-01-05 * "Metro Electric" "Utility bill"
+  Expenses:Utilities:General                            186.22 USD
+  Assets:Bank:Checking                                 -186.22 USD
+
+2025-01-06 * "Landlord LLC" "Monthly rent"
+  Expenses:Facilities:Rent                             2500.00 USD
+  Assets:Bank:Checking                                -2500.00 USD
+
+2025-01-07 * "Payroll" "Biweekly wages"
+  Expenses:Payroll:Wages                               1840.00 USD
+  Assets:Bank:Checking                                -1840.00 USD
+
+2025-01-08 * "IRS" "Employer payroll tax"
+  Expenses:Payroll:Taxes                                312.45 USD
+  Assets:Bank:Checking                                 -312.45 USD
+
+2025-01-09 * "State Comptroller" "Sales tax remittance"
+  Liabilities:SalesTax:State                             62.10 USD
+  Assets:Bank:Checking                                  -62.10 USD
+
+2025-01-10 * "Card" "POS paper + cups"
+  Expenses:Supplies                                      88.40 USD
+  Liabilities:CreditCard:Primary                        -88.40 USD
+
+2025-01-11 ! "Unknown Vendor" "Ambiguous purchase"
+  ; simplefin-id: demo-pending-001
+  ; source: Demo Bank / Checking
+  Assets:Bank:Checking                                  -47.99 USD
+  Expenses:Uncategorized                                 47.99 USD
+
+2025-01-12 * "Online host" "Website hosting"
+  Expenses:Technology:Hosting                            24.00 USD
+  Liabilities:CreditCard:Primary                        -24.00 USD
+
+2025-01-15 * "Square" "Daily sales summary"
+  ; source: square-api (demo)
+  Assets:Square:Clearing                                954.20 USD
+  Expenses:Fees:PaymentProcessing                        29.10 USD
+  Liabilities:TipsPayable                               -40.00 USD
+  Liabilities:SalesTax:State                            -71.85 USD
+  Income:Sales                                         -871.45 USD
+
+2025-01-16 * "Square" "Payout to bank"
+  Assets:Bank:SquareChecking                            954.20 USD
+  Assets:Square:Clearing                               -954.20 USD
+
+2025-01-20 * "Owner card payment"
+  Liabilities:CreditCard:Primary                        112.40 USD
+  Assets:Bank:Checking                                 -112.40 USD
+
+2025-01-22 * "Transfer" "Square checking to operating"
+  Assets:Bank:Checking                                 1600.00 USD
+  Assets:Bank:SquareChecking                          -1600.00 USD
+
+2025-01-28 * "Insurance Co" "Business liability policy"
+  Expenses:Insurance                                    210.00 USD
+  Assets:Bank:Checking                                 -210.00 USD

@@ -1,0 +1,57 @@
+;; ============================================================
+;; Chart of accounts — small-business starter template
+;; Customize names for your banks, cards, and expense categories.
+;; ============================================================
+
+;; Assets
+2025-01-01 open Assets:Bank:Checking                 USD
+2025-01-01 open Assets:Bank:SquareChecking           USD
+2025-01-01 open Assets:Square:Clearing               USD
+2025-01-01 open Assets:TransferClearing              USD
+2025-01-01 open Assets:LeaseDeposit                  USD
+
+;; Liabilities
+2025-01-01 open Liabilities:CreditCard:Primary       USD
+2025-01-01 open Liabilities:SalesTax:State           USD
+2025-01-01 open Liabilities:TipsPayable              USD
+2025-01-01 open Liabilities:Loans:Business           USD
+
+;; Equity
+2025-01-01 open Equity:Owner:Primary                 USD
+2025-01-01 open Equity:Opening-Balances              USD
+2025-01-01 open Equity:Adjustments                   USD
+
+;; Income
+2025-01-01 open Income:Sales                         USD
+2025-01-01 open Income:Sales:Online                  USD
+2025-01-01 open Income:Other                         USD
+2025-01-01 open Income:Uncategorized                 USD
+
+;; COGS
+2025-01-01 open Expenses:COGS:IngredientsPackaging   USD
+
+;; Operating expenses
+2025-01-01 open Expenses:Payroll:Wages               USD
+2025-01-01 open Expenses:Payroll:Taxes               USD
+2025-01-01 open Expenses:Facilities:Rent             USD
+2025-01-01 open Expenses:Facilities:Repairs          USD
+2025-01-01 open Expenses:Utilities:General           USD
+2025-01-01 open Expenses:Utilities:Internet          USD
+2025-01-01 open Expenses:Utilities:Phone             USD
+2025-01-01 open Expenses:Technology:Hosting          USD
+2025-01-01 open Expenses:Technology:Software         USD
+2025-01-01 open Expenses:Technology:Hardware         USD
+2025-01-01 open Expenses:Fees:PaymentProcessing      USD
+2025-01-01 open Expenses:Fees:Stripe                 USD
+2025-01-01 open Expenses:Fees:Bank                   USD
+2025-01-01 open Expenses:Marketing                   USD
+2025-01-01 open Expenses:Insurance                   USD
+2025-01-01 open Expenses:Supplies                    USD
+2025-01-01 open Expenses:Equipment                   USD
+2025-01-01 open Expenses:Professional                USD
+2025-01-01 open Expenses:Interest                    USD
+2025-01-01 open Expenses:Taxes:LicensesPermits       USD
+2025-01-01 open Expenses:Meals                       USD
+2025-01-01 open Expenses:Shipping                    USD
+2025-01-01 open Expenses:Vehicle:Fuel                USD
+2025-01-01 open Expenses:Uncategorized               USD
